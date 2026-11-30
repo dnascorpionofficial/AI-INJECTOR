@@ -4,7 +4,7 @@ November 29 - 2026
 Version Code : 206
 "Shell/Bash Part Refinement"
 commits : +6 / -0
-• Improved action button and add STingerLab support
+• Improved action button and add STingerLab-SN support
 ---
 |
 ---
