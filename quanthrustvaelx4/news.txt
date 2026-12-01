@@ -1,10 +1,10 @@
 QUANTHRUST VAEL X4 CHANGELOGS
 |
-November 29 - 2026
+December 02 - 2026
 Version Code : 206
 "Shell/Bash Part Refinement"
-commits : +6 / -0
-• Improved action button and add STingerLab-SN support
+commits : +117 / -43
+• Improved action button with multiple WebUI host and fallbacks
 ---
 |
 ---
